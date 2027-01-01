@@ -1,0 +1,21 @@
+{
+  "name": "sessioncast-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline coding-agent session secret redactor (Claude Code/Codex .jsonl, Asciinema v2 .cast, Markdown), CSP-locked single-file interactive HTML replay compiler, and plugin manifest linter (ESM, POSIX CLI & Stdio JSON-RPC 2.0 MCP Server).",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/any1tan/sessioncast-mcp.git"
+  },
+  "bin": {
+    "sessioncast": "./cli/sessioncast-cli.mjs",
+    "sessioncast-mcp": "./mcp/sessioncast-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/open_core.test.mjs"
+  }
+}
