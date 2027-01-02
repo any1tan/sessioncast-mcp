@@ -11,6 +11,19 @@ Zero-dependency offline **coding-agent session secret & path redactor**, **CSP-l
 
 ---
 
+## Open-Core (MIT Free) vs. SessionCast Studio Pro (`$19` One-Time Instant ZIP)
+
+| Edition & Capability | Open-Core MIT (This Repo — `$0`) | [SessionCast Studio Pro (`$19` One-Time ZIP)](https://ko-fi.com/s/f6ae4d0d7b) |
+| --- | --- | --- |
+| Ordered 8-category secret & path redactor (`.jsonl`, Asciinema v2 `.cast`, Markdown), ANSI stripper, CSP-locked single-file HTML replay compiler & Claude Code / Cursor plugin manifest linter (`ESM`, `CLI` + `stdio` MCP) | Included (`MIT`) | Included (`MIT`) |
+| Deterministic verification suite (`node --test test/open_core.test.mjs`) & local CI automation | Included | Included |
+| Offline Single-File macOS HTML5 Tactile Replay & Redaction Studio (`connect-src 'none'`, self-hosted `.woff2` fonts) + Chrome/Firefox MV3 Extension (`0` host permissions) | — | **Included in Instant `.ZIP`** |
+| Checkout & Terms | Free (`git clone`) | **[1-Click `$19` Instant Download](https://ko-fi.com/s/f6ae4d0d7b)** (Card, Apple Pay & PayPal · No Subscription) |
+
+> **Direct `$19` Instant Checkout:** **[Download SessionCast Studio Pro (`$19` One-Time `.ZIP`)](https://ko-fi.com/s/f6ae4d0d7b)** — Offline HTML5 Studio + Chrome/Firefox MV3 Extension · Companion session cost auditor: **[AgentLedger Studio Pro (`$19`)](https://ko-fi.com/s/25d4567a65)** · All bundles: **[ko-fi.com/1tanany/shop](https://ko-fi.com/1tanany/shop)**
+
+---
+
 ## Quickstart (Node.js >= 20, Zero `npm install` Needed)
 
 ```bash
@@ -89,19 +102,11 @@ const manifestCheck = validatePluginManifest({ "plugin.json": { name: "my-tool",
 
 ---
 
-## Open-Core MIT vs Offline Pro Studio Bundles ($19 One-Time)
+## Companion & Direct `$19` Studio Pro Download
 
-| Capability | MIT Open-Core (This Repo) | Offline Pro Desktop & MV3 Suites ($19 One-Time) |
-| --- | --- | --- |
-| 8-Category Secret & Path Redactor, ANSI Stripper & Multi-Format Parser (`ESM` + `CLI`) | Included | Included |
-| CSP-Locked Single-File HTML Replay, PR `.MD`, Clean `.CAST` & Plugin Linter | Included | Included |
-| Stdio JSON-RPC 2.0 MCP Server (`3` deterministic tools) | Included | Included |
-| Offline macOS HTML5 Tactile Studio (`connect-src 'none'`, self-hosted `.woff2` fonts) | — | Included |
-| Chrome MV3 & Firefox Gecko MV3 Extensions (`0` host permissions) | — | Included |
-| Offline Verify-Only Ed25519 Pro Seat License (Zero Subscriptions) | — | Included |
-
-- **Any1Tan Offline Pro Storefront (All `$19` One-Time Desktop + MV3 Suites)**: **[https://ko-fi.com/1tanany/shop](https://ko-fi.com/1tanany/shop)**
-- **Companion Coding-Agent Cost & Checkpoint Suite (`$19` One-Time)**: **[AgentLedger Studio Pro](https://ko-fi.com/s/25d4567a65)**
+- **Direct `$19` Instant Download — SessionCast Studio Pro (`$19` One-Time `.ZIP`):** [https://ko-fi.com/s/f6ae4d0d7b](https://ko-fi.com/s/f6ae4d0d7b)
+- **Any1Tan Offline Pro Storefront (All `$19` One-Time Desktop + MV3 Suites):** [https://ko-fi.com/1tanany/shop](https://ko-fi.com/1tanany/shop)
+- **Companion Coding-Agent Cost & Checkpoint Suite (`$19` One-Time):** [AgentLedger Studio Pro (`https://ko-fi.com/s/25d4567a65`)](https://ko-fi.com/s/25d4567a65)
 
 ## Technical Reference Specification
 
